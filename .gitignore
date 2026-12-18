@@ -1,0 +1,16 @@
+# Environnements Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Épisodes générés et fichiers temporaires
+FINAL_*.mp3
+temp_*.mp3
+
+# Divers
+.env
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
