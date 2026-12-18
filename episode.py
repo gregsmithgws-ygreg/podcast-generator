@@ -10,7 +10,7 @@ from pydub import AudioSegment
 PODCAST_NAME = "MyPodcast"                # Nom du podcast, utilisé dans l'intro
 INTRO_TEXT   = f"The {PODCAST_NAME} experience"   # Texte de l'intro (adaptez la graphie à la prononciation voulue)
 
-VOICE       = "fr-FR-VivienneNeural"      # Main content voice (French)
+VOICE       = "fr-FR-VivienneMultilingualNeural"      # Main content voice (French)
 INTRO_VOICE = "fr-FR-HenriNeural"         # Energetic intro voice
 
 # Deep, slow voice for the spoken outro
